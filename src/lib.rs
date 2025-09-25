@@ -268,7 +268,9 @@ pub mod helpers {
     pub use crate::utils::{decode_with_error_tracing, DecodeErrorTrace};
     pub use crate::utils::{list_storage_entries, list_storage_entries_any, StorageEntry};
     #[cfg(feature = "legacy")]
-    pub use crate::utils::{type_registry_from_metadata, type_registry_from_metadata_any};
+    pub use crate::utils::{
+        type_registry_from_metadata, type_registry_from_metadata_any, ToTypeRegistry,
+    };
 
     /// An alias to [`scale_decode::visitor::decode_with_visitor`]. This can be used to decode the byte ranges
     /// given back from functions like [`crate::extrinsics::decode_extrinsic_current`] or
